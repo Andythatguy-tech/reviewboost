@@ -15,22 +15,22 @@ window.SITE_CONFIG = {
       price: 150,
       unit: "one-time",
       blurb: "A one-time cleanup so your Google profile looks as good as your work.",
-      features: ["Profile cleanup: hours, services, categories", "Photo tidy-up and cover photo", "Review QR card design (print-ready)", "Review request text/email templates", "Written summary of what changed"]
+      features: ["Full profile cleanup: hours, services, categories", "Photo tidy-up and cover photo", "Review QR card PDF (print-ready)", "Review request text/email templates", "Written summary of what changed"]
     },
     {
       name: "Bundle",
       price: 150,
-      unit: "setup + $49/mo",
-      blurb: "Setup plus ongoing growth — first month of Growth included.",
+      unit: "setup, 1st month incl.",
+      blurb: "Start here: $150 covers setup and your first month of care. Then $49/month, cancel anytime.",
       popular: true,
-      features: ["Everything in Setup", "First month of Growth included", "Then $49/month, cancel anytime", "Review replies handled for you", "Monthly Google post"]
+      features: ["Everything in Setup", "First month of monthly care included", "Then $49/month — cancel anytime", "4 posts a month + review replies within 2 business days", "You keep ownership — manager access only, never owner"]
     },
     {
       name: "Growth",
       price: 49,
       unit: "per month",
-      blurb: "Ongoing review and profile care after setup. Cancel anytime.",
-      features: ["We reply to new reviews", "Monthly Google post (offer, update, photo)", "Hours and info kept up to date", "Simple monthly summary", "No long contract"]
+      blurb: "Done-for-you monthly care after setup. Most services charge $150–$300/month; software alone can cost this much.",
+      features: ["4 Google posts every month", "Replies to new reviews within 2 business days", "Profile upkeep: hours, info and photos checked", "Simple monthly summary", "Cancel anytime — no long contract"]
     }
   ]
 };

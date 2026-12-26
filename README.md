@@ -1,9 +1,14 @@
 # ReviewBoost — Google Profile Fix-Up & Reviews
 
-Placeholder brand, editable in `config.js` (brand name, contact email, prices). One-page static site, no build step, Nexus clean glass style.
+One-page static site, no build step, Nexus clean glass style. Brand, contact email
+(andrewmickael274@gmail.com) and prices live in `config.js`.
 
-Packages: Setup $150 one-time · Growth $49/mo · Bundle $150 setup + $49/mo, first month included.
+Offer: free Google profile check with screenshots (no pitch if it already looks good) ·
+Setup $150 one-time (cleanup, QR card PDF, templates) · Bundle $150 setup with first
+month included, then $49/mo, cancel anytime · Growth $49/mo done-for-you (4 posts/month,
+review replies within 2 business days, profile upkeep, monthly summary). Most services
+charge $150–$300/mo; review software alone can cost about $49/mo. Client keeps ownership —
+manager access only, never owner. No fake reviews, ever.
 
-Before publishing: set real `contactEmail` in config.js (currently hello@example.com placeholder, form in setup mode), confirm brand name/prices/payment route.
-
-Files: index.html, styles.css, app.js, config.js, outreach-pitch.md, delivery-checklist.md, preview/ screenshots.
+Live: https://andythatguy-tech.github.io/reviewboost/
+Files: index.html, styles.css, app.js, config.js, preview/ screenshots.
