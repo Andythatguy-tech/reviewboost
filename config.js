@@ -6,7 +6,7 @@
 window.SITE_CONFIG = {
   brandName: "ReviewBoost",
   tagline: "Google profile fix-up and review generation for local businesses",
-  contactEmail: "hello@example.com", // TODO: replace with real inbox before publishing
+  contactEmail: "andrewmickael274@gmail.com",
   bookingUrl: "",
   turnaround: "Profile cleanup in about a week",
   packages: [
